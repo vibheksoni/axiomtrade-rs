@@ -324,3 +324,7 @@ Built with excellence using:
 **axiomtrade-rs** - Professional trading infrastructure for the decentralized future.
 
 [GitHub](https://github.com/vibheksoni/axiomtrade-rs) | [Documentation](https://docs.rs/axiomtrade-rs) | [Examples](examples/) | [Support](https://github.com/vibheksoni/axiomtrade-rs/issues)
+
+---
+
+Maintained by [Vibhek Soni](https://vibheksoni.com/) ([@vibheksoni](https://github.com/vibheksoni)). Backend systems, AI infrastructure and security research.
