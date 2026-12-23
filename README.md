@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is outdated and no longer maintained. Axiom Trade may have changed its API since the last update, so parts of this SDK may not work. The code stays up for reference.
+
 <div align="center">
   <img src="assets/logo.png" alt="axiomtrade-rs" width="200">
   
@@ -24,7 +27,6 @@
 - **Intuitive API** - Clean, idiomatic Rust interfaces
 - **Extensive examples** - 20+ real-world examples from basic auth to HFT strategies
 - **Complete documentation** - Every method documented with examples
-- **Active maintenance** - Regular updates and community support
 
 ## Features
 
